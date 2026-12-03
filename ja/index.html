@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipVoice</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav>
+  <a href="../en/">English</a>
+  <!-- <a href="api-setup.html">API キー設定ガイド</a> -->
+  <a href="privacy.html">プライバシーポリシー</a>
+</nav>
+<header>
+  <img src="../appicon.png?v=2" alt="ClipVoice" width="128" height="128" style="margin-bottom: 16px;">
+  <h1>ClipVoice</h1>
+  <p>Mac / iPhone / iPad 用テキスト読み上げアプリ</p>
+</header>
+<main>
+  <section>
+    <h2>ClipVoice について</h2>
+    <p>ClipVoice は、コピーしたテキストやアプリケーションで選択したテキストを音声で読み上げるアプリです。Mac ではメニューバーに常駐し、iPhone / iPad では背面タップなどに割り当てたショートカットから呼び出して使います。外国語のテキストを翻訳してから読み上げることもできます。</p>
+    <div style="margin-top: 20px;">
+      <a href="https://apps.apple.com/jp/app/clipvoice/id6761611954?mt=12" class="btn">Mac App Store でダウンロード</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>主な機能</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>すぐに使える</h3>
+        <p>Apple 標準の音声合成を搭載。API キーの設定なしで、インストール直後から読み上げが可能です。</p>
+      </div>
+      <div class="feature-card">
+        <h3>高品質音声</h3>
+        <p>Apple 標準の音声合成エンジンを使用し、自然な音声で読み上げます。</p>
+        <!-- <p>Google Cloud Text-to-Speech の Neural2 / Chirp 3: HD 音声に対応。API キーを設定するだけで、より自然な音声にアップグレードできます。<a href="api-setup.html" style="font-size:13px;">設定方法</a></p> -->
+      </div>
+      <div class="feature-card">
+        <h3>⌘C ⌘C で読み上げ（Mac）</h3>
+        <p>テキストを選択して ⌘C を素早く2回押すだけで読み上げ開始。どのアプリからでも使えます。</p>
+      </div>
+      <div class="feature-card">
+        <h3>モニターウィンドウ</h3>
+        <p>読み上げている内容をウィンドウに表示し、読み上げ中の部分をハイライト。速度と音量もその場で調節できます。</p>
+      </div>
+      <div class="feature-card">
+        <h3>iPhone / iPad 対応</h3>
+        <p>テキストをコピーして iPhone の背面をタップするだけで読み上げ開始。読み上げ中の部分をハイライトしながら読み、終わると元のアプリに戻ります。</p>
+      </div>
+      <div class="feature-card">
+        <h3>翻訳してから読み上げ</h3>
+        <p>テキストが自分の言語でないときは、日本語または英語に翻訳してから読み上げます。外国語の記事も耳で聞いて内容をつかめます。</p>
+      </div>
+      <div class="feature-card">
+        <h3>自動言語検出</h3>
+        <p>日本語と英語を自動的に判別し、適切な音声で読み上げます。テキスト全体で一貫した音声を使用します。</p>
+      </div>
+      <div class="feature-card">
+        <h3>段落ポーズ</h3>
+        <p>段落の区切りで自然な間を入れて読み上げます。長い文章でも聞き取りやすい読み上げを実現。</p>
+      </div>
+      <div class="feature-card">
+        <h3>サービスメニュー対応（Mac）</h3>
+        <p>macOS のサービスメニューに統合。他のアプリケーションから選択テキストを直接読み上げできます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>モニターウィンドウ（Mac）</h2>
+    <p>設定で「読み上げ中にモニターウィンドウを表示」をオンにすると、読み上げの開始と同時に、読み上げている内容を表示するウィンドウが開きます。</p>
+    <img src="monitor.png" alt="読み上げ中の部分がハイライトされたモニターウィンドウ" class="screenshot" width="650" height="489">
+    <ul>
+      <li>読み上げ中の部分がハイライトされるので、目で追いながら聞くことができます。</li>
+      <li>ウィンドウ下部のスライダーで、読み上げの速度と音量を調節できます。</li>
+      <li>「停止」ボタンで読み上げを中止できます。</li>
+      <li>ウィンドウはほかのアプリの手前に表示され、作業中のアプリの操作を妨げません。</li>
+      <li>設定の「透明度」で、ウィンドウを半透明にすることもできます。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>iPhone / iPad で使う</h2>
+    <p>iPhone / iPad では、ほかのアプリで選択したテキストをアプリが直接受け取ることができないため、「コピー → ショートカット」の2ステップで読み上げます。</p>
+    <ol>
+      <li>ClipVoice を開き、「使い方」の「ショートカットを追加」をタップして、読み上げ用のショートカット「ClipVoice」を追加します。</li>
+      <li>設定アプリの「アクセシビリティ」>「タッチ」>「背面タップ」で、ダブルタップまたはトリプルタップに「ClipVoice」を割り当てます。</li>
+      <li>読みたいテキストを選択してコピーし、iPhone の背面をタップします。</li>
+    </ol>
+    <ul>
+      <li>ClipVoice が開き、読み上げ中の部分をハイライトしながら読み上げます。長い文章は読み上げに合わせて自動でスクロールします。</li>
+      <li>「読み上げ中断」で中断し、「再開」で中断した段落から続きを読みます。</li>
+      <li>最後まで読み終わるか「戻る」をタップすると、元のアプリに戻ります。</li>
+      <li>設定で、読み上げの速度とアピアランス（ライト / ダーク）を変更できます。</li>
+    </ul>
+    <p>背面タップは iPhone の機能です。iPad では、追加したショートカットをホーム画面やコントロールセンターなどから実行してください。</p>
+  </section>
+
+  <section>
+    <h2>翻訳してから読み上げ</h2>
+    <p>設定の「翻訳してから読み上げ」がオンのとき（初期設定はオン）、テキストの言語を自動で判別し、お使いのデバイスの言語と違う場合は翻訳してから読み上げます。</p>
+    <ul>
+      <li>翻訳先は、デバイスの言語（日本語または英語）です。</li>
+      <li>翻訳には macOS / iOS の翻訳機能を使います。macOS 15 以降、iOS 18 以降が必要です。</li>
+      <li>初めて翻訳する言語では、翻訳用の言語データのダウンロードを求められることがあります。</li>
+      <li>原文のまま読み上げたいときは、設定で「翻訳してから読み上げ」をオフにしてください。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>動作環境</h2>
+    <ul>
+      <li>Mac：macOS 13 以降</li>
+      <li>iPhone / iPad：iOS 17 / iPadOS 17 以降</li>
+      <li>翻訳してから読み上げ：macOS 15 以降、iOS 18 / iPadOS 18 以降</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>サポート</h2>
+    <p>バグ報告や機能リクエストは、GitHub の Issues ページからお願いします。</p>
+    <div style="margin-top: 12px;">
+      <a href="https://github.com/cometheart314/ClipVoice/issues" class="btn btn-secondary">Issues を開く</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>&copy; 2026 Satoshi Matsumoto. All rights reserved.</p>
+  <p><a href="privacy.html">プライバシーポリシー</a></p>
+</footer>
+</body>
+</html>
